@@ -1,0 +1,31 @@
+## @file
+#  HollowFirmware platform DXE driver.
+#
+#  SPDX-License-Identifier: MIT
+##
+
+[Defines]
+  INF_VERSION    = 0x00010005
+  BASE_NAME      = HollowPlatformDxe
+  FILE_GUID      = 81af8bf0-8002-400c-afd7-e55b9c5c4aec
+  MODULE_TYPE    = DXE_DRIVER
+  VERSION_STRING = 1.0
+  ENTRY_POINT    = HollowPlatformDxeEntry
+
+[Sources]
+  HollowPlatformDxe.c
+
+[Packages]
+  MdePkg/MdePkg.dec
+  HollowFirmwarePkg/HollowFirmwarePkg.dec
+
+[LibraryClasses]
+  DebugLib
+  UefiBootServicesTableLib
+  UefiDriverEntryPoint
+
+[Guids]
+  gHollowConsoleReadyEventGroupGuid  ## CONSUMES ## Event
+
+[Depex]
+  TRUE
