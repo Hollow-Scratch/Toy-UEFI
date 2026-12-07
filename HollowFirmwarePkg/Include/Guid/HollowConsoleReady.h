@@ -6,4 +6,4 @@
 
 #pragma once
 
-extern EFI_GUID  gHollowConsoleReadyEventGroupGuid;
+extern EFI_GUID gHollowConsoleReadyEventGroupGuid;
