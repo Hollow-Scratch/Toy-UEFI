@@ -1,0 +1,15 @@
+## @file
+#  Package declarations for HollowFirmware.
+##
+
+[Defines]
+  DEC_SPECIFICATION = 0x0001001A
+  PACKAGE_NAME      = HollowFirmwarePkg
+  PACKAGE_GUID      = 25b0d95b-6be7-4fd8-a084-4c1bf0773347
+  PACKAGE_VERSION   = 0.1
+
+[Includes]
+  Include
+
+[Guids]
+  gHollowFirmwareTokenSpaceGuid = { 0xbec4c05f, 0x1ae9, 0x4d22, { 0x99, 0x38, 0xa8, 0xe3, 0xae, 0x08, 0x44, 0x33 } }

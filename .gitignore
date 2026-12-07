@@ -1,34 +1,70 @@
-# Prerequisites
-*.d
+[Bb]uild/
+out/
+dist/
 
-# Object files
+Conf/BuildEnv.sh
+Conf/build_rule.txt
+Conf/target.txt
+Conf/tools_def.txt
+external/edk2/Build/
+external/edk2/Conf/BuildEnv.sh
+external/edk2/Conf/build_rule.txt
+external/edk2/Conf/target.txt
+external/edk2/Conf/tools_def.txt
+external/edk2/BaseTools/Source/C/bin/
+external/edk2/BaseTools/Source/C/libs/
+
+*.efi
+*.fd
+*.rom
+*.bin
+*.fv
+*.ffs
+*.sec
+*.depex
+*.ui
+*.ver
+*.pe32
+*.te
+*.raw
+*.vpd
+*.inc
+*.img
+*.iso
+*.qcow2
+*OVMF_VARS*.fd
+debug.log
+serial.log
+
+*.d
+*.dep
+
 *.o
 *.ko
 *.obj
 *.elf
+*.s
+*.i
+*.ii
 
-# Linker output
 *.ilk
 *.map
 *.exp
+*.lst
 
-# Precompiled Headers
 *.gch
 *.pch
 
-# Libraries
 *.lib
 *.a
 *.la
 *.lo
-
-# Shared objects (inc. Windows DLLs)
 *.dll
 *.so
 *.so.*
 *.dylib
 
-# Executables
+
 *.exe
 *.out
 *.app
@@ -36,13 +72,16 @@
 *.x86_64
 *.hex
 
-# Debug files
 *.dSYM/
 *.su
 *.idb
 *.pdb
+*.dwo
+*.debug
+core
+core.*
+vgcore.*
 
-# Kernel Module Compile Results
 *.mod*
 *.cmd
 .tmp_versions/
@@ -51,5 +90,19 @@ Module.symvers
 Mkfile.old
 dkms.conf
 
-# debug information files
-*.dwo
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+
+.vscode/
+.idea/
+.cache/
+compile_commands.json
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
